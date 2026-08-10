@@ -9,10 +9,6 @@ import (
 	"github.com/cespare/xxhash/v2"
 )
 
-const (
-	bigM uint64 = 65537
-)
-
 // Maglev :
 type Maglev struct {
 	n           uint64 //size of VIP backends

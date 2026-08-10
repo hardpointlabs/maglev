@@ -203,7 +203,7 @@ func TestDistributionCoherency(t *testing.T) {
 	if err != nil {
 		t.Error("Creation failed", err)
 	}
-	mm2, err := NewMaglev(names1, lookupSizeM)
+	mm2, err := NewMaglev(names2, lookupSizeM)
 	if err != nil {
 		t.Error("Creation failed", err)
 	}
